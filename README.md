@@ -68,7 +68,8 @@ ds_python/
 ├── week5/
 ├── .gitignore
 └── README.md
-[200~Each weekly folder contains the corresponding notebook, report, and supporting files.
+```
+##Each weekly folder contains the corresponding notebook, report, and supporting files.
 Machine Learning Results
 ModelAccuracy
 Logistic Regression98.35%
